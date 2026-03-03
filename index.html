@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Suraiya Parvin | ECE Portfolio</title>
+    <!-- favicon -->
+    <link rel="shortcut icon" href="./img/logo.svg" type="image/x-icon" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-gradient px-4 border-bottom fixed-top"
+      style="box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2)"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand fs-2" href="#home"
+          >Suraiya<span class="text-warning"> Parvin</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#header_navbar"
+          aria-controls="header_navbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse text-center" id="header_navbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-5">
+            <li class="nav-item"
+              ><a class="nav-link active" href="#home">Home</a></li
+            >
+            <li class="nav-item"
+              ><a class="nav-link" href="#about">About</a></li
+            >
+            <li class="nav-item"
+              ><a class="nav-link" href="#project">Projects</a></li
+            >
+            <li class="nav-item"
+              ><a class="nav-link" href="#expertise">Expertise</a></li
+            >
+            <li class="nav-item"
+              ><a class="nav-link" href="#contact">Contact</a></li
+            >
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div id="home" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#home"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#home"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#home"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active c-item">
+          <img
+            src="https://plus.unsplash.com/premium_photo-1714618807212-d3348f38c903?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8RWxlY3Ryb25pY3MlMjBhbmQlMjBDb21tdW5pY2F0aW9uJTIwKEVDRSklMjBFbmdpbmVlcmluZ3xlbnwwfHwwfHx8MA%3D%3D"
+            class="d-block w-100 c-img"
+            alt="Slide 1"
+          />
+          <div class="carousel-caption top-0 mt-4 text-start">
+            <p class="mt-5 fs-3 fw-semibold text-warning shadow-sm">
+              Empower Your Innovation
+            </p>
+            <h3 class="display-4 fw-bold text-info shadow-lg">
+              Explore the World of Electronics
+            </h3>
+            <button
+              class="btn btn-primary px-4 py-2 fs-5 mt-4 shadow-sm"
+              type="button"
+            >
+              View Projects
+            </button>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item c-item">
+          <img
+            src="https://images.unsplash.com/photo-1555664424-778a1e5e1b48?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8RWxlY3Ryb25pY3MlMjBhbmQlMjBDb21tdW5pY2F0aW9uJTIwKEVDRSklMjBFbmdpbmVlcmluZ3xlbnwwfHwwfHx8MA%3D%3D"
+            class="d-block w-100 c-img"
+            alt="Slide 2"
+          />
+          <div class="carousel-caption top-0 mt-4 text-start">
+            <p class="mt-5 fs-3 fw-semibold text-warning shadow-sm">
+              Design Smart Circuits
+            </p>
+            <h3 class="display-4 fw-bold text-info shadow-lg">
+              Build Real Embedded Systems
+            </h3>
+            <button
+              class="btn btn-warning px-4 py-2 fs-5 mt-4 shadow-sm"
+              type="button"
+            >
+              Explore Research
+            </button>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item c-item">
+          <img
+            src="https://images.unsplash.com/photo-1745571479662-54a2ad1c747f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzV8fEVsZWN0cm9uaWNzJTIwYW5kJTIwQ29tbXVuaWNhdGlvbiUyMChFQ0UpJTIwRW5naW5lZXJpbmd8ZW58MHx8MHx8fDA%3D"
+            class="d-block w-100 c-img"
+            alt="Slide 3"
+          />
+          <div class="carousel-caption top-0 mt-4 text-start">
+            <p class="mt-5 fs-3 fw-semibold text-info shadow-sm">
+              Master Communication Systems
+            </p>
+            <h3 class="display-4 fw-bold text-warning shadow-lg">
+              Shape the Future of Technology
+            </h3>
+            <button class="btn btn-danger px-4 py-2 fs-5 mt-4 shadow-sm">
+              Contact Me
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#home"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#home"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about py-5">
+      <div class="container">
+        <!-- Section Title -->
+        <div class="text-center my-5">
+          <h1 data-aos="fade-up" data-aos-offset="200">
+            About <span class="text-primary">Me</span>
+          </h1>
+          <hr class="w-25 m-auto" />
+        </div>
+
+        <div class="row align-items-center">
+          <!-- About Text -->
+          <div
+            class="col-md-6"
+            data-aos="fade-right"
+            data-aos-offset="200"
+            data-aos-duration="1000"
+          >
+            <h2>Who Am I?</h2>
+            <p class="p-2">
+              I am <strong>Suraiya Parvin</strong>, a dedicated Electronics &
+              Communication Engineering (ECE) student at HSTU, Dinajpur. I am
+              deeply passionate about circuits, embedded systems, IoT, and
+              wireless communication technologies. I love designing innovative
+              solutions and exploring the latest in electronics to create
+              practical, real-world applications.
+            </p>
+            <button type="button" class="btn btn-light mb-4"
+              >More About Me</button
+            >
+
+            <!-- Accordion for Details -->
+            <div class="accordion" id="about_accordion">
+              <!-- Research Interests -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne"
+                    aria-expanded="true"
+                    aria-controls="collapseOne"
+                  >
+                    Research Interests
+                  </button>
+                </h2>
+                <div
+                  id="collapseOne"
+                  class="accordion-collapse collapse show"
+                  aria-labelledby="headingOne"
+                  data-bs-parent="#about_accordion"
+                >
+                  <div class="accordion-body">
+                    Focused on IoT, embedded systems, wireless communication,
+                    and circuit design, I aim to develop innovative electronics
+                    solutions with real-world applications.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Technical Skills -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo"
+                    aria-expanded="false"
+                    aria-controls="collapseTwo"
+                  >
+                    Technical Skills
+                  </button>
+                </h2>
+                <div
+                  id="collapseTwo"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingTwo"
+                  data-bs-parent="#about_accordion"
+                >
+                  <div class="accordion-body">
+                    Arduino, Raspberry Pi, MATLAB, PCB Design, Circuit
+                    Simulation, Embedded Systems, IoT Development, Sensors &
+                    Actuators.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hobbies & Activities -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree"
+                    aria-expanded="false"
+                    aria-controls="collapseThree"
+                  >
+                    Activities & Hobbies
+                  </button>
+                </h2>
+                <div
+                  id="collapseThree"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingThree"
+                  data-bs-parent="#about_accordion"
+                >
+                  <div class="accordion-body">
+                    Circuit designing, robotics, electronics blogging,
+                    participating in tech competitions, exploring emerging
+                    technologies, and building hands-on projects.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- About Image -->
+          <div class="col-md-6 text-center text-md-end" data-aos="fade-left">
+            <img
+              src="./img/about_img.jpg"
+              class="img-fluid img-thumbnail rounded"
+              alt="About ECE"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Section -->
+    <section id="project" class="article py-5 bg-light">
+      <div class="container">
+        <div class="text-center my-5">
+          <h1 data-aos="fade-up" data-aos-offset="200"
+            >Technical <span class="text-primary">Projects</span></h1
+          >
+          <hr class="w-25 m-auto" />
+        </div>
+
+        <div class="row g-4 mt-3">
+          <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="100">
+            <div class="card h-100 project-card">
+              <img
+                src="./img/project_1.jpg"
+                class="card-img-top"
+                alt="Smart Home Automation"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Smart Home Automation</h5>
+                <p class="card-text"
+                  >An IoT-based system to control home appliances remotely using
+                  Arduino and sensors.</p
+                >
+                <a href="#" class="btn btn-primary mt-auto">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="200">
+            <div class="card h-100 project-card">
+              <img
+                src="./img/project_2.jpg"
+                class="card-img-top"
+                alt="Wireless Communication"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Wireless Communication Simulation</h5>
+                <p class="card-text"
+                  >MATLAB simulation of data transmission over wireless
+                  channels, demonstrating signal efficiency.</p
+                >
+                <a href="#" class="btn btn-primary mt-auto">Learn More</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="300">
+            <div class="card h-100 project-card">
+              <img
+                src="./img/project_3.jpg"
+                class="card-img-top"
+                alt="IoT Weather System"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">IoT Weather Monitoring System</h5>
+                <p class="card-text"
+                  >Real-time weather monitoring using IoT devices, providing
+                  live updates and analytics.</p
+                >
+                <a href="#" class="btn btn-primary mt-auto">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section id="expertise" class="services py-5">
+      <div class="container">
+        <div class="text-center my-5">
+          <h1 data-aos="fade-up" data-aos-duration="1000" data-aos-offset="200"
+            >My <span class="text-primary">Expertise</span></h1
+          >
+          <hr class="w-25 m-auto" />
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="card service-card h-100 text-center">
+              <div class="card-body">
+                <i class="fa-solid fa-microchip fa-3x mb-3 text-primary"></i>
+                <h5 class="card-title mt-3">Circuit Design</h5>
+                <p class="card-text"
+                  >Design and simulate electronic circuits for various
+                  applications using modern tools.</p
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card service-card h-100 text-center">
+              <div class="card-body">
+                <i class="fa-solid fa-robot fa-3x mb-3 text-success"></i>
+                <h5 class="card-title mt-3">Embedded Systems</h5>
+                <p class="card-text"
+                  >Develop projects with Arduino, Raspberry Pi, and
+                  microcontrollers for real-world solutions.</p
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="card service-card h-100 text-center">
+              <div class="card-body">
+                <i class="fa-solid fa-signal fa-3x mb-3 text-danger"></i>
+                <h5 class="card-title mt-3">Communication Systems</h5>
+                <p class="card-text"
+                  >Analyze and implement wireless and wired communication
+                  protocols and simulations.</p
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact py-5 bg-light">
+      <div class="container">
+        <div class="text-center my-5" data-aos="fade-up">
+          <h1>Contact <span class="text-primary">Me</span></h1>
+          <hr class="w-25 mx-auto" />
+        </div>
+
+        <div class="row">
+          <div class="col-md-6 mb-4" data-aos="fade-right">
+            <form class="row g-3 needs-validation contact-form" novalidate>
+              <div class="col-md-6">
+                <label for="inputName" class="form-label">Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="inputName"
+                  placeholder="Enter Your Name"
+                  required
+                />
+                <div class="invalid-feedback">Please provide a Name.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="inputEmail" class="form-label">Email</label>
+                <input
+                  type="email"
+                  class="form-control p-2"
+                  id="inputEmail"
+                  placeholder="Enter Your Email"
+                  required
+                />
+                <div class="invalid-feedback"
+                  >Please provide a valid email.</div
+                >
+              </div>
+
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="4"
+                  placeholder="Your Message"
+                  required
+                ></textarea>
+                <div class="invalid-feedback">Please provide a message.</div>
+              </div>
+
+              <div class="col-12">
+                <button
+                  type="submit"
+                  class="btn btn-primary w-100 contact-btn border-0"
+                  >Send Message</button
+                >
+              </div>
+            </form>
+          </div>
+
+          <div class="col-md-6" data-aos="fade-left">
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.834053812271!2d90.35759351431551!3d23.81031238451472!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c74b6ff0892d%3A0x1c6e9a19c01bb2c7!2sSadar%20Ghat%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1630242993804!5m2!1sen!2sbd"
+                width="100%"
+                height="350px"
+                style="border: 0; border-radius: 10px"
+                allowfullscreen=""
+                loading="lazy"
+                class="pt-5"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-white py-5" style="background-color: #1c1e21">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3 text-center text-md-start mb-4">
+            <h5 class="fw-bold mb-3"
+              >Suraiya<span class="text-primary"> Parvin</span></h5
+            >
+            <p
+              >Showcasing electronics & communication projects, skills, and
+              expertise.</p
+            >
+          </div>
+          <div class="col-md-3 text-center text-md-start mb-4">
+            <h5 class="text-uppercase mb-3">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#about" class="footer-link">About</a></li>
+              <li><a href="#project" class="footer-link">Projects</a></li>
+              <li><a href="#expertise" class="footer-link">Expertise</a></li>
+              <li><a href="#contact" class="footer-link">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-3 text-center text-md-start mb-4">
+            <h5 class="text-uppercase mb-3">Contact</h5>
+            <ul class="list-unstyled">
+              <li
+                ><i class="fas fa-home mr-2"></i>
+                <strong>HSTU</strong> Dinajpur, Bangladesh</li
+              >
+              <li
+                ><i class="fas fa-envelope mr-2"></i>
+                suriyaparvinhstu@gmail.com</li
+              >
+              <li><i class="fas fa-phone mr-2"></i> +8801758407710</li>
+            </ul>
+          </div>
+          <div class="col-md-3 text-center text-md-start mb-4">
+            <h5 class="text-uppercase mb-3">Follow Me</h5>
+            <a href="./index.html" class="text-white me-3"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="./index.html" class="text-white me-3"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="./index.html" class="text-white me-3"
+              ><i class="fab fa-github"></i
+            ></a>
+          </div>
+        </div>
+
+        <hr class="mt-4" />
+        <p class="text-center mb-0">
+          © 2026 <strong>Suraiya Parvin</strong> — ECE Portfolio. All Rights
+          Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
